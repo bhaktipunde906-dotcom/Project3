@@ -1,176 +1,538 @@
-.nav{
-    background-color: rgb(139, 224, 139);
-    width: auto;
-    position: sticky;
-    top:0px;
+* {
+    box-sizing: border-box;
 }
-.n1{
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* ================= NAVBAR ================= */
+
+.nav {
+    background-color: rgb(139, 224, 139);
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.n1 {
     display: flex;
     justify-content: space-between;
-    gap:20px;
+    align-items: center;
+    gap: 20px;
+    padding: 5px 20px;
 }
-.n2{
+
+.n2 {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap:30px;
+    gap: 30px;
     font-size: 30px;
     padding: 5px;
 }
-.n4{
+
+.n4 {
     color: black;
     text-decoration: none;
 }
-#n1{
+
+.n4:hover {
+    color: rgb(6, 182, 251);
+}
+
+#n1 {
     height: 70px;
     width: 100px;
     text-align: center;
     padding-top: 5px;
     padding-left: 5px;
+    object-fit: contain;
 }
-html{
-    scroll-behavior: smooth;
+
+/* ================= HOME ================= */
+
+.h1 {
+    display: flex;
+    padding: 50px 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    min-height: 500px;
 }
-.h1{
-display: flex;
-padding: 20px;
-justify-content: center;
-align-items: center;
-gap:50px;
-}
-#h1{
+
+#h1 {
     font-size: 40px;
     font-weight: bolder;
-    color:green;
-    
+    color: green;
 }
-#h2{
+
+#h2 {
     font-size: 35px;
-    color:black;
+    color: black;
 }
-#h3{
+
+#h3 {
     font-size: 30px;
-    color:green;
+    color: green;
 }
-#a1{
+
+#n2 {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+    border-radius: 20px;
+}
+
+/* ================= ABOUT ================= */
+
+#a1 {
     font-size: 35px;
     font-weight: bold;
-    color:green;
+    color: green;
     text-indent: 3px;
     text-align: center;
+    margin-top: 50px;
 }
-#a2{
+
+#a2 {
     font-size: 28px;
     text-align: center;
     padding-left: 100px;
     padding-right: 100px;
     line-height: 40px;
+    max-width: 1300px;
+    margin-left: auto;
+    margin-right: auto;
 }
-#a3{
+
+#a3 {
     font-size: 35px;
-    color:green;
+    color: green;
     font-weight: bold;
-     text-align: center;
+    text-align: center;
+    margin-top: 40px;
 }
-#a4{
+
+#a4 {
     font-size: 30px;
     color: black;
     font-weight: bold;
-     text-align: center;
-}
-#a5{
-    font-size: 30px;
-    color: black;
-     text-align: center;
-}
-#a6{
-    text-decoration:underline;
-    padding-left: 200px;
-}
-#s1{
-    font-size: 35px;
-    font-weight: bold;
-    color:green;
     text-align: center;
 }
-#s2{
-    height:100px;
-    width:100px;
+
+#a5 {
+    font-size: 30px;
+    color: black;
+    text-align: center;
+}
+
+#a6 {
+    text-decoration: underline;
+    text-align: center;
+    font-weight: bold;
+    font-size: 28px;
+}
+
+/* ================= SKILLS ================= */
+
+#s1 {
+    font-size: 35px;
+    font-weight: bold;
+    color: green;
+    text-align: center;
+}
+
+#s2 {
+    height: 100px;
+    width: 100px;
     font-weight: bold;
     border-radius: 10px;
+    object-fit: contain;
 }
-#s3{
+
+#s3 {
     font-size: 35px;
     color: green;
     text-align: center;
     font-weight: bold;
+    margin-top: 50px;
 }
-#s4{
+
+#s4 {
     font-size: 25px;
 }
-#s4:hover{
-    color:rgb(6, 182, 251);
+
+#s4:hover {
+    color: rgb(6, 182, 251);
 }
-.s1{
+
+.s1 {
     font-size: 30px;
+    text-align: center;
 }
-.s2{
-    display:flex;
+
+.s2 {
+    display: flex;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap:50px;
+    gap: 30px;
+    padding: 20px;
 }
-.s3{
+
+.s3 {
     display: flex;
-    align-items: center;
+    align-items: stretch;
     justify-content: center;
     flex-direction: column;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
 }
-.s4{
+
+.s4 {
     font-size: 20px;
     height: fit-content;
-    width: fit-content;
+    width: 100%;
     border: solid 2px rgb(120, 139, 120);
-    padding: 10px;
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 10px;
 }
-.s5{
-    line-height: 3px;
+
+.s5 {
+    line-height: 1.5;
 }
-#c1{
+
+/* ================= CONTACT ================= */
+
+#c1 {
     font-size: 30px;
 }
-#c2{
+
+#c2 {
     font-size: 20px;
     font-weight: bold;
 }
-#c3{
+
+#c3 {
     font-size: 25px;
+    overflow-wrap: anywhere;
 }
-.c1{
+
+.c1 {
     height: fit-content;
-    width:fit-content;
-    border: 10px;
+    width: 250px;
+    border: solid 2px rgb(120, 139, 120);
     text-align: center;
-    line-height: 5px;
-    padding: 10px;
+    line-height: 1.5;
+    padding: 20px;
+    border-radius: 10px;
 }
-#c4{
+
+#c4 {
     font-size: 35px;
     font-weight: bold;
-    color:green;
+    color: green;
     text-align: center;
+    margin-top: 50px;
 }
-#c5{
+
+#c5 {
     background-color: rgb(139, 224, 139);
     text-align: center;
     font-size: 30px;
     height: fit-content;
-    width:auto;
+    width: 100%;
+    padding: 15px;
+    margin-top: 40px;
 }
-.mainc{
+
+.mainc {
     display: flex;
     justify-content: center;
-    align-items: center;
-    gap:50px;
+    align-items: stretch;
+    gap: 50px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+/* ================= TABLET ================= */
+
+@media screen and (max-width: 900px) {
+
+    .n2 {
+        font-size: 24px;
+        gap: 20px;
+    }
+
+    .h1 {
+        gap: 30px;
+    }
+
+    #h1 {
+        font-size: 35px;
+    }
+
+    #h2 {
+        font-size: 30px;
+    }
+
+    #h3 {
+        font-size: 27px;
+    }
+
+    #n2 {
+        width: 250px;
+        height: 250px;
+    }
+
+    #a2 {
+        padding-left: 50px;
+        padding-right: 50px;
+        font-size: 24px;
+        line-height: 35px;
+    }
+
+    .mainc {
+        gap: 25px;
+    }
+}
+
+/* ================= MOBILE ================= */
+
+@media screen and (max-width: 600px) {
+
+    /* Navbar */
+
+    .n1 {
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        padding: 5px;
+    }
+
+    #n1 {
+        height: 55px;
+        width: 80px;
+    }
+
+    .n2 {
+        width: 100%;
+        gap: 12px;
+        font-size: 18px;
+        padding: 5px;
+        flex-wrap: wrap;
+    }
+
+    /* Home */
+
+    .h1 {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 15px;
+        gap: 15px;
+        min-height: auto;
+    }
+
+    #h1 {
+        font-size: 30px;
+        margin-bottom: 10px;
+    }
+
+    #h2 {
+        font-size: 24px;
+    }
+
+    #h3 {
+        font-size: 22px;
+    }
+
+    #n2 {
+        width: 200px;
+        height: 200px;
+    }
+
+    /* About */
+
+    #a1 {
+        font-size: 25px;
+        padding: 0 10px;
+        margin-top: 35px;
+    }
+
+    #a2 {
+        font-size: 18px;
+        padding-left: 20px;
+        padding-right: 20px;
+        line-height: 28px;
+        text-align: justify;
+    }
+
+    #a3 {
+        font-size: 27px;
+        margin-top: 30px;
+    }
+
+    #a4 {
+        font-size: 21px;
+        padding: 0 15px;
+    }
+
+    #a5 {
+        font-size: 19px;
+        padding: 0 15px;
+    }
+
+    #a6 {
+        font-size: 21px;
+    }
+
+    /* Skills */
+
+    #s1 {
+        font-size: 25px;
+        padding: 0 10px;
+    }
+
+    .s2 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .s1 {
+        font-size: 18px;
+        margin: 5px;
+    }
+
+    #s2 {
+        width: 80px;
+        height: 80px;
+        display: block;
+        margin: 0 auto 5px auto;
+    }
+
+    #s3 {
+        font-size: 27px;
+        margin-top: 30px;
+    }
+
+    .s3 {
+        padding: 10px;
+        width: 100%;
+    }
+
+    .s4 {
+        font-size: 16px;
+        padding: 15px;
+        width: 100%;
+        overflow-wrap: anywhere;
+    }
+
+    .s5 {
+        line-height: 1.5;
+    }
+
+    /* Contact */
+
+    #c4 {
+        font-size: 28px;
+        margin-top: 35px;
+    }
+
+    .mainc {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .c1 {
+        width: 90%;
+        max-width: 300px;
+        padding: 15px;
+    }
+
+    #c1 {
+        font-size: 24px;
+    }
+
+    #c2 {
+        font-size: 18px;
+    }
+
+    #c3 {
+        font-size: 17px;
+    }
+
+    #c5 {
+        font-size: 19px;
+        padding: 12px;
+    }
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media screen and (max-width: 400px) {
+
+    .n2 {
+        font-size: 16px;
+        gap: 9px;
+    }
+
+    #h1 {
+        font-size: 26px;
+    }
+
+    #h2 {
+        font-size: 21px;
+    }
+
+    #h3 {
+        font-size: 20px;
+    }
+
+    #n2 {
+        width: 170px;
+        height: 170px;
+    }
+
+    #a1 {
+        font-size: 22px;
+    }
+
+    #a2 {
+        font-size: 17px;
+        padding-left: 15px;
+        padding-right: 15px;
+        line-height: 26px;
+    }
+
+    .s2 {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    #s2 {
+        width: 70px;
+        height: 70px;
+    }
+
+    .s1 {
+        font-size: 16px;
+    }
+
+    .c1 {
+        width: 95%;
+    }
 }

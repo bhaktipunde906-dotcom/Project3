@@ -8,28 +8,27 @@ import Nav from './Nav';
 
 const App = () => {
   return (
-<div>
-  <div className='nav'>
-    <Nav></Nav>
-  </div>
+    <div>
+      <div className='nav'>
+        <Nav></Nav>
+      </div>
 
-  <div id='Home'>
-  <Home></Home>
-  </div>
+      <div id='Home'>
+        <Home></Home>
+      </div>
 
-  <div id='About'>
-  <About></About>
-  </div>
+      <div id='About'>
+        <About></About>
+      </div>
 
-  <div id='Skills'>
-  <Skills></Skills>
-  </div>
+      <div id='Skills'>
+        <Skills></Skills>
+      </div>
 
-  <div id='Contact'>
-  <Contact></Contact>     
-  </div>
-
-</div>
+      <div id='Contact'>
+        <Contact></Contact>
+      </div>
+    </div>
   )
 }
 
