@@ -15,8 +15,6 @@ const About = () => {
 
         I am a hardworking and quick learner who is always interested in improving my skills. My <b>goal</b> is to become a professional React Developer and build useful,
         user-friendly web applications.
-
-        <p id='a6'>Thank you!</p>
       </p>
 
       <p id='a3'>Education</p>

@@ -85,8 +85,8 @@ body {
 }
 
 #n2 {
-    width: 300px;
-    height: 300px;
+    width: 400px;
+    height: 400px;
     object-fit: contain;
     border-radius: 20px;
 }
@@ -99,7 +99,6 @@ body {
     color: green;
     text-indent: 3px;
     text-align: center;
-    margin-top: 50px;
 }
 
 #a2 {
@@ -107,8 +106,6 @@ body {
     text-align: center;
     padding-left: 100px;
     padding-right: 100px;
-    line-height: 40px;
-    max-width: 1300px;
     margin-left: auto;
     margin-right: auto;
 }
@@ -132,13 +129,6 @@ body {
     font-size: 30px;
     color: black;
     text-align: center;
-}
-
-#a6 {
-    text-decoration: underline;
-    text-align: center;
-    font-weight: bold;
-    font-size: 28px;
 }
 
 /* ================= SKILLS ================= */
